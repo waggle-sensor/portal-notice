@@ -1,4 +1,4 @@
 { 
-  "message": "Sage is currently undergoing unplanned server maintenance.  Nodes, the Portal, and the Data API will be unavailable until maintenance is complete.  Thank you for your patience.", 
+  "message": "Sage is currently experiencing an unplanned service interruption.  Node access, the Portal, and the Data API will be unavailable until services can be restored.  Please check back later for updates and an ETA.  Thank you for your patience.",
   "severity": "warning" 
 }
